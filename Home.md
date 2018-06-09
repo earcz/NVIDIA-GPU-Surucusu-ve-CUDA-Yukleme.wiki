@@ -1,6 +1,6 @@
 ## Giriş
 
-### GPU
+### NVIDIA GPU
 Ekran kartlarını (GPU) Linux işletim sisteminde kullanmak için sürücü (driver) yükleme işleminin yapılması gerekmektedir. Çünkü Linux kurulu bilgisayarlarda GPU'nun özelliklerini kullanabilmemiz için gerekli yazılım mevcut değildir. Bunun yerine açık kaynak yazılım olan Nouveau yazılımı mevcuttur. GPU sürücüsünü yükleyebilmek için birkaç farklı yöntem vardır. Bunlardan birisi `apt-get` ile repository'den direkt çekilip kurulabilir. Bu yöntem kolay olduğu için başlangıç seviyesinde olanlar için önerilir. Ancak, repository'den yükleme işleminin bazı dezavantajları vardır. Bunlar;
 
 * Ubuntu reposunda bulunan sürücü genellikle en son sürüm değildir.
