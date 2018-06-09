@@ -29,7 +29,9 @@ Eğer direkt olarak terminalden indirmek isterseniz, aşağıdaki komutu kullana
 
 Gerekliliklerin ve sürücünün yüklenmesine dair resmi bilgiye [buradan](http://us.download.nvidia.com/XFree86/Linux-x86/173.14.12/README/index.html) ulaşabilirsiniz. Ancak, resmi döküman karmaşık olduğundan dolayı, yükleme için önemli adımlar aşağıda verilmiştir. Ubuntu için aşağıdaki komut  yeterlidir.
 
-`sudo apt-get install build-essential gcc-multilib dkms` build-essential`: sürücüyü kurmak için
+`sudo apt-get install build-essential gcc-multilib dkms` 
+
+`build-essential`: sürücüyü kurmak için
 
 `gcc-multilib`   : 32-bit desteği sağlamak için (opsiyonel)
 
