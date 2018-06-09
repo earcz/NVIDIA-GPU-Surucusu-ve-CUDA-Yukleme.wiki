@@ -55,7 +55,7 @@ _Not: bilgisayar yeniden başladığında ekran çözünürlüğü kötü olacak
 
  `sudo update-initramfs -u`
 
-### Masaüstü Yönticisini Durdurma
+### Masaüstü Yöneticisini Durdurma
 
 Bilgisayar yeniden başladıktan sonra ve sürücüyü yüklemeden önce, masaüstü yöneticisini durdurmamız gerekmektedir. Ubuntu için varsayılan masaüstü yöneticisi`lightdm`'dir. Eğer aşağıdaki komutu uyguladıktan sonra ekranınız kaybolmazsa, `lightdm` yerine `gdm` veya `kdm`'yi deneyin
 Aşağıdaki komutu uygulamadan önce, telefonunuzla sıradaki başlık olan "Yüklemeyi Başlatma"'nın içeriğinin fotoğrafını çekin. Çünkü masaüstü görünümünden çıkacaksınız.
