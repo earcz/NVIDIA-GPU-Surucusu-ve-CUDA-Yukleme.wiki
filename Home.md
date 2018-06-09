@@ -43,7 +43,11 @@ Nouveau, NVIDIA grafik kartlarının çalışması için geliştirilmiş açık 
 
 `sudo nano /etc/modprobe.d/blacklist-nouveau.conf`
 
-Şimdi ise karaliste'yi oluşturmak için, açılan dosya içerine aşağıdaki iki satırı kopyalayıp yapıştırın. Ardından, `ctrl+O` (write out)'ya basıp enter tuşuna basın. Artık, `ctrl + x` yapıp çıkabilirsiniz.
+Şimdi ise karaliste'yi oluşturmak için, açılan dosya içerisine aşağıdaki iki satırı kopyalayıp yapıştırın. Ardından, `ctrl+O` (write out)'ya basıp enter tuşuna basın. Artık, `ctrl + x` yapıp çıkabilirsiniz.
+
+`blacklist nouveau`
+
+`options nouveau modeset=0`
 
 Şimdi sıradaki komutu uygulayın ve ardından bilgisayarınızı yeniden başlatın 
 
