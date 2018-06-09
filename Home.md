@@ -9,6 +9,6 @@ Ekran kartlarını (GPU) Linux işletim sisteminde kullanmak için sürücü (dr
 İstenilen sürümü yükleyebilmek için sürücünün `.run` dosyasının indirilip kurulması gerekmektedir. Yükleme işlemini sıralı bir şekilde uygulamalı olarak gerçekleştireceğiz. Kurulum hakkında detaylı bilgiyi [NVIDIA GPU Surucusu Yukleme](https://github.com/earcz/NVIDIA-GPU-Surucusu-ve-CUDA-Yukleme/wiki/NVIDIA-GPU-Surucusu-Yukleme) başlığı altında bulabilirsiniz.
 
 ### CUDA
-CUDA'yı bilgisayarınıza kurabilmek için NVIDIA'nın ekran kartlarından birine sahip olmanız gerekmektedir. CUDA kurulumundan sonra, cuDNN aktifleştirme işlemini uygulayacağız. Kurulum hakkında detaylı bilgiyi "CUDA Yukleme" başlığı altında bulabilirsiniz.
+CUDA'yı bilgisayarınıza kurabilmek için NVIDIA'nın ekran kartlarından birine sahip olmanız gerekmektedir. CUDA kurulumundan sonra, cuDNN aktifleştirme işlemini uygulayacağız. Kurulum hakkında detaylı bilgiyi [CUDA Yukleme](https://github.com/earcz/NVIDIA-GPU-Surucusu-ve-CUDA-Yukleme/wiki/CUDA-Yukleme) başlığı altında bulabilirsiniz.
 
 Not: Eğer hem GPU sürücüsünü hem de CUDA'yı yükleyecekseniz, NVIDIA GPU Surucusu Yukleme sayfasından başlamanızı öneririm.
