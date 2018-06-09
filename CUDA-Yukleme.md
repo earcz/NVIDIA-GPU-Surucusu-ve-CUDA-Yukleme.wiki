@@ -86,6 +86,37 @@ Aşağıdaki komut aslında runfile ile yükleme yapıldığında uygulanması g
 
 Bu adımlar başarılı bir şekilde uygulandıysa, yükleme işlemi başarılı bir şekilde gerçekleşmiş demektir. Şimdi bilgisayarınızı yeniden başlatın. Terminale gidip, `nvcc --version` komutunu yazıp enter'a basın. CUDA'nnın yüklenip yüklenmediğini bu komut ile kontrol edebilirsiniz.
 
+### cuDNN Aktifleştirme
+
+cuDNN'i kullanmak için gerekli dosyaları ilgili CUDA dosyalarının içine kopyalamamız gerekir. cuDNN'i aktifleştirmek bir yükleme işlemi değildir. cuDNN'i [buradan](https://developer.nvidia.com/cudnn) indirebilirsiniz.
+
+* Eğer `.tar` dosyası indirdiyseniz, indirdiğiniz klasöre gidin ve terminal açın.
+
+Dosyaları dışarı çıkarın;
+
+`tar -xzvf cudnn-9.0-linux-x64-v7.tgz`
+
+Aşağıdaki komutları sırasıyla uygulayın. Bu komutlar ilgili cuDNN dosyalarını CUDA Toolkit'in içindeki ilgili dosyalara kopyalayacaktır;
+
+`sudo cp cuda/include/cudnn.h /usr/local/cuda/include`
+
+`sudo cp cuda/lib64/libcudnn* /usr/local/cuda/lib64`
+
+`sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*`
+
+* Eğer .deb dosyası indirdiyseniz, indirdiğiniz klasöre gidip terminal açın ve aşağıdaki komutları sırasıyla uygulayın. Aşağıdaki komutlarda `libcudnn7`ile başlayan yerleri indirdiğiniz dosya adı ile değiştirin. Aynısı `cudaX.Y` için de geçerli.
+
+`sudo dpkg -i libcudnn7_7.0.3.11-1+cudaX.Y_amd64.deb`  (runtime library için)
+
+`sudo dpkg -i libcudnn7-dev_7.0.3.11-1+cudaX.Y_amd64.deb` (developer library'i indirdiyseniz)
+
+`sudo dpkg -i libcudnn7-doc_7.0.3.11-1+cudaX.Y_amd64.deb` (code samples'ı ve cuDNN Library User Guide'ı indirdiyseniz) 
+
+
+
+
+
+
 
 
 
