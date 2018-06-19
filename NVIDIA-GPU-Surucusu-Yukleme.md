@@ -64,7 +64,7 @@ Aşağıdaki komutu uygulamadan önce, telefonunuzla sıradaki başlık olan "Y�
 
 ### Yüklemeyi Başlatma
 
-Karşınızda duran siyah ekranda sisteme giriş yapmanız istenecektir. `login:` kısmına kullanıcı adınızı yazıp enter'a basın. Ardından bilgisayar şifrenizi girin. Sisteme giriş yaptıktan sonra,
+Sisteminize giriş yapabilmeniz için `ctrl + alt + F1` tuşlarına basın. `login:` kısmına kullanıcı adınızı, `password` kısmına şifresinizi yazıp enter'a basın. Sisteme giriş yaptıktan sonra,
 
 `cd <sürücünün bulunduğu adres>` (örnek: cd ~/Downloads)
 
