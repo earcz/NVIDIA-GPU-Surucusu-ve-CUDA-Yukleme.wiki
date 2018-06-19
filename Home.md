@@ -11,4 +11,7 @@ Ekran kartlarını (GPU) Linux işletim sisteminde kullanmak için sürücü (dr
 ### CUDA
 CUDA'yı bilgisayarınıza kurabilmek için NVIDIA'nın ekran kartlarından birine sahip olmanız gerekmektedir. CUDA kurulumundan sonra, cuDNN aktifleştirme işlemini uygulayacağız. Kurulum hakkında detaylı bilgiyi [CUDA Yukleme](https://github.com/earcz/NVIDIA-GPU-Surucusu-ve-CUDA-Yukleme/wiki/CUDA-Yukleme) başlığı altında bulabilirsiniz.
 
-Not: Eğer hem GPU sürücüsünü hem de CUDA'yı yükleyecekseniz, NVIDIA GPU Surucusu Yukleme sayfasından başlamanızı öneririm.
+Uyarılar: 
+
+* Eğer hem GPU sürücüsünü hem de CUDA'yı yükleyecekseniz, NVIDIA GPU Surucusu Yukleme sayfasından başlamanızı öneririm.
+* Bir programın son versiyonunu yüklemek her zaman iyi bir seçim değildir. Bu programları hangi amaç için kullanacaksanız; kütüphanelerin ve cuda gibi programların uyumlu sürümlerinin hangisi olduğunu öğrenip, uygun olanı yüklemeniz gerekir. Örnek: NVIDIA-DIGITS 6, CUDA 9.1 ile çalışmıyor (bu yazının yazıldığı tarihe göre). Bu yüzden dolayı, CUDA 9.0 veya 8.0'ı yüklemelisiniz. Bu rehberdeki yüklemeler, yazının yazılmış olduğu tarihe göre en son sürümler kullanılarak oluşturulmuştur. 
